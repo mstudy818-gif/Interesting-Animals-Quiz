@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Interesting Animals Quiz</title>
+
+<link rel="stylesheet" href="hw.css">
+</head>
+
+<body>
+
+<header>
+<h1>Interesting Animals Quiz</h1>
+<p>Choose the correct answer</p>
+</header>
+
+<div class="container">
+
+<div class="animals">
+  <div class="animal">
+    <img src="images.jpg" alt="Macaw">
+    <h3>Macaw</h3>
+  </div>
+
+  <div class="animal">
+    <img src="download.jpg" alt="Chameleon">
+    <h3>Chameleon</h3>
+  </div>
+
+  <div class="animal">
+    <img src="downloa.jpg" alt="Frog">
+    <h3>Frog</h3>
+  </div>
+</div>
+
+<div class="question">
+<h3>1. What is the macaw?</h3>
+<label><input type="radio" name="q1" value="A"> A) A reptile</label>
+<label><input type="radio" name="q1" value="B"> B) A bird</label>
+<label><input type="radio" name="q1" value="C"> C) An amphibian</label>
+<label><input type="radio" name="q1" value="D"> D) A mammal</label>
+</div>
+
+<div class="question">
+<h3>2. Where do macaws live?</h3>
+<label><input type="radio" name="q2" value="A"> A) Europe</label>
+<label><input type="radio" name="q2" value="B"> B) Australia</label>
+<label><input type="radio" name="q2" value="C"> C) Mexico and Central & South America</label>
+<label><input type="radio" name="q2" value="D"> D) Asia</label>
+</div>
+
+<div class="question">
+<h3>3. What do macaws have?</h3>
+<label><input type="radio" name="q3" value="A"> A) Small wings</label>
+<label><input type="radio" name="q3" value="B"> B) No feathers</label>
+<label><input type="radio" name="q3" value="C"> C) Big wings with colourful feathers</label>
+<label><input type="radio" name="q3" value="D"> D) Wet skin</label>
+</div>
+
+<div class="question">
+<h3>4. What is a chameleon?</h3>
+<label><input type="radio" name="q4" value="A"> A) A bird</label>
+<label><input type="radio" name="q4" value="B"> B) A reptile</label>
+<label><input type="radio" name="q4" value="C"> C) An amphibian</label>
+<label><input type="radio" name="q4" value="D"> D) A fish</label>
+</div>
+
+<div class="question">
+<h3>5. Where do chameleons usually live?</h3>
+<label><input type="radio" name="q5" value="A"> A) Cold places</label>
+<label><input type="radio" name="q5" value="B"> B) In the sea</label>
+<label><input type="radio" name="q5" value="C"> C) Warm places, especially Africa</label>
+<label><input type="radio" name="q5" value="D"> D) The North Pole</label>
+</div>
+
+<div class="question">
+<h3>6. What is special about chameleons?</h3>
+<label><input type="radio" name="q6" value="A"> A) Long necks</label>
+<label><input type="radio" name="q6" value="B"> B) Big wings</label>
+<label><input type="radio" name="q6" value="C"> C) Strange eyes</label>
+<label><input type="radio" name="q6" value="D"> D) Wet skin</label>
+</div>
+
+<div class="question">
+<h3>7. Where do frogs live?</h3>
+<label><input type="radio" name="q7" value="A"> A) Only on land</label>
+<label><input type="radio" name="q7" value="B"> B) Only in water</label>
+<label><input type="radio" name="q7" value="C"> C) In water and on land</label>
+<label><input type="radio" name="q7" value="D"> D) In deserts only</label>
+</div>
+
+<div class="question">
+<h3>8. Frogs are ____.</h3>
+<label><input type="radio" name="q8" value="A"> A) Birds</label>
+<label><input type="radio" name="q8" value="B"> B) Reptiles</label>
+<label><input type="radio" name="q8" value="C"> C) Mammals</label>
+<label><input type="radio" name="q8" value="D"> D) Amphibians</label>
+</div>
+
+<button onclick="checkAnswers()">Submit</button>
+
+<script>
+function checkAnswers() {
+    const answers = {
+        q1: 'B',
+        q2: 'C',
+        q3: 'C',
+        q4: 'B',
+        q5: 'C',
+        q6: 'C',
+        q7: 'C',
+        q8: 'D'
+    };
+
+    let score = 0;
+    for (let q in answers) {
+        const selected = document.querySelector('input[name="'+q+'"]:checked');
+        if (selected && selected.value === answers[q]) {
+            score++;
+        }
+    }
+
+    alert("Your score is " + score + " out of 8");
+}
+</script>
+
+</div>
+</body>
+</html>
